@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+plotly
+mysql-connector-python
+scikit-learn
+xgboost
+python-dotenv
+faker
